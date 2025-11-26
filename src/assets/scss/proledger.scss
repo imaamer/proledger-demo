@@ -1,0 +1,34 @@
+/*!
+
+=========================================================
+* PROLEDGERS
+=========================================================
+
+* Product Page: https://www.pro-ledgers.com/
+* Copyright 2020 Proledgers (https://www.pro-ledgers.com/)
+
+* Coded by Muhammad Amir
+
+=========================================================
+*/
+
+// variables and mixins
+@import "proledger/variables";
+@import "proledger/mixins";
+@import "proledger/shadows";
+
+// plugin css
+@import "proledger/plugins/plugin-nouislider";
+@import "proledger/plugins/plugin-perfect-scrollbar";
+@import "proledger/plugins/plugin-react-datetime";
+@import "proledger/plugins/plugin-react-bootstrap-sweetalert";
+@import "proledger/plugins/plugin-react-chartist";
+@import "proledger/plugins/plugin-react-big-calendar";
+@import "proledger/plugins/plugin-react-jvectormap";
+@import "proledger/plugins/plugin-react-table";
+@import "proledger/plugins/plugin-react-tagsinput";
+
+// Core CSS
+@import "proledger/misc";
+@import "proledger/fileupload";
+@import "proledger/fixed-plugin";

@@ -1,0 +1,68 @@
+const gulp = require("gulp");
+const gap = require("gulp-append-prepend");
+
+gulp.task("licenses", async function () {
+  // this is to add Proledgers licenses in the production mode for the minified js
+  gulp
+    .src("build/static/js/*chunk.js", { base: "./" })
+    .pipe(
+      gap.prependText(`/*!
+
+      =========================================================
+      * PROLEDGERS
+      =========================================================
+      
+      * Product Page: https://www.pro-ledgers.com/
+      * Copyright 2020 Proledgers (https://www.pro-ledgers.com/)
+      
+      * Coded by Muhammad Amir
+      
+      =========================================================
+
+*/`)
+    )
+    .pipe(gulp.dest("./", { overwrite: true }));
+
+  // this is to add Proledgers licenses in the production mode for the minified html
+  gulp
+    .src("build/index.html", { base: "./" })
+    .pipe(
+      gap.prependText(`<!--
+
+      =========================================================
+      * PROLEDGERS
+      =========================================================
+      
+      * Product Page: https://www.pro-ledgers.com/
+      * Copyright 2020 Proledgers (https://www.pro-ledgers.com/)
+      
+      * Coded by Muhammad Amir
+      
+      =========================================================
+
+-->`)
+    )
+    .pipe(gulp.dest("./", { overwrite: true }));
+
+  // this is to add Proledgers licenses in the production mode for the minified css
+  gulp
+    .src("build/static/css/*chunk.css", { base: "./" })
+    .pipe(
+      gap.prependText(`/*!
+
+      =========================================================
+      * PROLEDGERS
+      =========================================================
+      
+      * Product Page: https://www.pro-ledgers.com/
+      * Copyright 2020 Proledgers (https://www.pro-ledgers.com/)
+      
+      * Coded by Muhammad Amir
+      
+      =========================================================
+
+*/`)
+    )
+    .pipe(gulp.dest("./", { overwrite: true }));
+  return;
+});
